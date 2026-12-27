@@ -65,4 +65,4 @@ The ordering and reservation features are frontend demonstrations. No real order
 
 ---
 
-Developed as part of the Pinnacle Labs Web Development Internship Project.
+Developed by "Ayesha Meraj Hawai" as part of the Pinnacle Labs Web Development Internship Project.
