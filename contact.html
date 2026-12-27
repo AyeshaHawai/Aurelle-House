@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visit Us | Aurelle House</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600;6..96,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+<div class="announcement">
+A little extraordinary, every day <span>✦</span> Open daily · 12 PM – 11 PM
+</div>
+
+<header class="site-header">
+<a class="brand" href="index.html">AURELLE<span>HOUSE</span><i>✳</i></a>
+<button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+<span></span><span></span>
+</button>
+<nav class="main-nav">
+<a href="index.html">Home</a>
+<a href="menu.html">The Menu</a>
+<a href="about.html">Our Story</a>
+<a href="index.html#events">Events</a><a class="active" href="contact.html">Visit Us</a>
+<a class="nav-book" href="#reservation">Reserve a table <span>↗</span></a>
+</nav>
+<button class="cart-trigger" aria-label="Open your order">
+Bag <span class="cart-count">0</span>
+</button>
+</header>
+
+<main>
+<section class="page-hero contact-hero">
+<div class="section-kicker">AURELLE HOUSE / COME ON IN</div>
+<h1>Your place<br><em>at our table.</em></h1>
+<p>We're looking forward to having you. Find us, call us or save yourself a seat.</p>
+</section>
+
+<section class="contact-layout section-pad">
+
+<div class="contact-info">
+<div class="section-kicker">01 — FIND YOUR WAY</div>
+<h2>Come by<br><em>anytime.</em></h2>
+
+<div class="info-block">
+<span>ADDRESS</span>
+<p>18 Willow Lane, The Courtyard<br>Indiranagar, Bengaluru 560038</p>
+</div>
+
+<div class="info-block">
+<span>HOURS</span>
+<p>Monday – Sunday<br>12:00 PM – 11:00 PM</p>
+</div>
+
+<div class="info-block">
+<span>CALL US</span>
+<p>
+<a href="tel:+918040001234">+91 80 4000 1234</a><br>
+<a href="mailto:hello@aurellehouse.example">hello@aurellehouse.example</a>
+</p>
+</div>
+
+<div class="contact-social">
+<a href="#reservation">RESERVATIONS ↗</a>
+<span>FICTIONAL DETAILS FOR DEMO</span>
+</div>
+</div>
+
+<div class="reservation-card" id="reservation">
+<div class="section-kicker">02 — SAVE YOUR SEAT</div>
+<h2>Let's make<br><em>a plan.</em></h2>
+<p>Tell us a little about your visit. We'll show a demo confirmation right here.</p>
+
+<form id="reservation-form" class="reservation-form">
+
+<label>
+YOUR NAME
+<input name="guest" type="text" placeholder="Full name" required minlength="2">
+</label>
+
+<div class="form-row">
+<label>
+DATE
+<input name="date" type="date" required>
+</label>
+
+<label>
+TIME
+<select name="time" required>
+<option value="">Select time</option>
+<option>12:00 PM</option>
+<option>1:00 PM</option>
+<option>2:00 PM</option>
+<option>6:00 PM</option>
+<option>7:00 PM</option>
+<option>8:00 PM</option>
+<option>9:00 PM</option>
+<option>10:00 PM</option>
+</select>
+</label>
+</div>
+
+<div class="form-row">
+<label>
+GUESTS
+<select name="guests" required>
+<option value="">Guests</option>
+<option>1 guest</option>
+<option>2 guests</option>
+<option>3 guests</option>
+<option>4 guests</option>
+<option>5 guests</option>
+<option>6 guests</option>
+<option>7+ guests</option>
+</select>
+</label>
+
+<label>
+EMAIL
+<input name="email" type="email" placeholder="you@example.com" required>
+</label>
+</div>
+
+<label>
+ANYTHING WE SHOULD KNOW?
+<textarea name="notes" rows="3" placeholder="A special occasion, dietary note..."></textarea>
+</label>
+
+<button class="btn btn-dark" type="submit">
+Request a reservation <span>↗</span>
+</button>
+
+<small>This is a front-end demo. No real booking is sent.</small>
+</form>
+
+<div class="form-success" hidden>
+<span>✳</span>
+<h3>Your request is noted.</h3>
+<p>This demo has recorded your reservation details on screen. In a live restaurant website, the team would confirm availability.</p>
+<button class="text-link reset-reservation">Make another request ↻</button>
+</div>
+</div>
+</section>
+
+<section class="review-section section-pad">
+<div class="section-kicker">03 — KIND WORDS AROUND THE TABLE</div>
+<h2>Good company.<br><em>Good memories.</em></h2>
+
+<div class="review-grid">
+<blockquote>
+“The kind of place where lunch accidentally becomes a whole afternoon.”
+<span>— RIYA M. · GUEST REVIEW</span>
+</blockquote>
+
+<blockquote>
+“Beautiful flavours, thoughtful service and a room that feels special without trying too hard.”
+<span>— ARJUN K. · GUEST REVIEW</span>
+</blockquote>
+
+<blockquote>
+“We came for dinner and immediately planned our next visit.”
+<span>— MEERA S. · GUEST REVIEW</span>
+</blockquote>
+</div>
+
+<p class="review-disclaimer">Sample guest reviews created for this website concept.</p>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="footer-top">
+<a class="brand brand-footer" href="index.html">AURELLE<span>HOUSE</span><i>✳</i></a>
+<p>Good taste. Great stories.<br>Always a place for you.</p>
+<a class="back-top" href="#">BACK TO TOP ↑</a>
+</div>
+
+<div class="footer-bottom">
+<span>© 2026 AURELLE HOUSE · CONCEPT WEBSITE</span>
+<span>MADE FOR GOOD COMPANY</span>
+<div>
+<a href="menu.html">Menu</a>
+<a href="contact.html">Contact</a>
+<a href="#reservation">Reservations</a>
+</div>
+<p class="disclaimer">
+  AURELLE HOUSE is a fictional restaurant concept created for
+  design and educational purposes. It does not represent a real
+  restaurant or business.
+</p>
+</div>
+</footer>
+
+<div class="cart-overlay"></div>
+<aside class="cart-panel" aria-label="Your order" aria-hidden="true">
+<div class="cart-head">
+<div>
+<span class="section-kicker">YOUR SELECTION</span>
+<h2>Your bag <em class="cart-count-inline">0</em></h2>
+</div>
+<button class="cart-close" aria-label="Close order">×</button>
+</div>
+
+<div class="cart-items">
+<p class="empty-cart">Your bag is waiting for something lovely.</p>
+</div>
+
+<div class="cart-foot">
+<div class="cart-total">
+<span>Subtotal</span>
+<strong>₹ <span class="cart-total-value">0</span></strong>
+</div>
+<button class="btn btn-dark checkout-btn">Continue to checkout ↗</button>
+<small>Demo ordering experience · no payment will be collected.</small>
+</div>
+</aside>
+
+<div class="toast" role="status"></div>
+</body>
+</html>
