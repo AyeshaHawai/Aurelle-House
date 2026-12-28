@@ -1485,3 +1485,4 @@ h1 em, h2 em, blockquote em {
 .tonight{position:fixed;left:16px;bottom:16px;z-index:50;background:var(--lime);color:var(--ink);padding:12px 18px;border-radius:30px;font-size:12px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.3);animation:bob 2.4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-6px)}}
 .events-night .event-card{display:flex;flex-direction:column}.events-night .event-card img{order:-1}.events-night .under-link{align-self:flex-start}
+.reservation-form[hidden], .form-success[hidden] { display: none !important; }
