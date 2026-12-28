@@ -131,6 +131,7 @@ document.addEventListener("DOMContentLoaded", () => {
       reservationForm.hidden = true;
       const success = document.querySelector(".form-success");
       success.hidden = false;
+      success.scrollIntoView({ behavior: "smooth", block: "center" });
       const guest = reservationForm.elements.guest.value.trim();
       success.querySelector("h3").textContent = `Thank you, ${guest}.`;
     });
